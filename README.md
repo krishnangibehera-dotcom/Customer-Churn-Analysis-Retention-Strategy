@@ -193,9 +193,9 @@ Created different plots using Matplotlib and Seaborn to understand:
 
 ##  Author
 
-**Bibek Nayak**
+**Krishnangi Behera**
 
-Chemical Engineering Undergraduate
+Integrated masters in Life Sciences
 NIT Rourkela
 Data Analytics Enthusiast
 
