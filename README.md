@@ -195,9 +195,7 @@ Created different plots using Matplotlib and Seaborn to understand:
 
 **Krishnangi Behera**
 
-Integrated masters in Life Sciences
-NIT Rourkela
-Data Analytics Enthusiast
+Integrated masters in Life Sciences | NIT Rourkela | Data Analytics Enthusiast
 
 ---
 
